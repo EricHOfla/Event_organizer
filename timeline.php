@@ -42,3 +42,4 @@ while($row = mysql_fetch_assoc($result)){
         echo 'something went wrong';
     }
 }
+}
